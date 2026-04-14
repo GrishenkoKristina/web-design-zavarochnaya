@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Заварочная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;500;600&family=Noto+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/contacts.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Заварочная</a>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contacts.html" class="nav-link active">Контакты</a>
+            <a href="#" class="cart">
+                <span>Корзина</span>
+                <img src="images/icons/cart.svg" alt="">
+            </a>
+        </nav>
+    </header>
+
+    <section class="contacts">
+        <div class="container">
+            <h1 class="contacts-title">Контакты</h1>
+            
+            <div class="contacts-layout">
+                <div class="contacts-form-wrapper">
+                    <div class="contact-card">
+                        <h3 class="card-title">Связаться с нами</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Имя</label>
+                                    <input type="text" id="name" name="name" placeholder="Введите имя..." required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telegram">Telegram</label>
+                                    <input type="text" id="telegram" name="telegram" placeholder="Введите username">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">email</label>
+                                <input type="email" id="email" name="email" placeholder="Введите email..." required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Ваше сообщение</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Введите ваше сообщение" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contacts-info-wrapper">
+                    <div class="contact-card">
+                        <h3 class="card-title">Связаться с нами</h3>
+                        <div class="contacts-list">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="images/icons/phone.svg" alt="">
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Телефон</span>
+                                    <span class="contact-value">8-(812)-999-99-99</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="images/icons/geo.svg" alt="">
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Адрес</span>
+                                    <span class="contact-value">г. Санкт-Петербург, Вознесенский пр. 57, офис 210</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <img src="images/icons/email.svg" alt="">
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">zavarocjnaya@mail.ru</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card hours-card">
+                        <h3 class="card-title">Часы работы</h3>
+                        <div class="hours-grid">
+                            <div class="hours-item">
+                                <span class="hours-day">Понедельник - Пятница</span>
+                                <span class="hours-time">10:00-18:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="hours-day">Суббота</span>
+                                <span class="hours-time">10:00-16:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="hours-day">Воскресенье</span>
+                                <span class="hours-time">Выходной</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.9!2d30.3141!3d59.9343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310f6!2z0JzQvtGB0LrQstCw0Y8g0L_RgNC-0YHQv9Cw0YHRgdC60LjQuSDQv9GA0LjQvdC40LzQsNC70LjQt9C90YvQuSDRg9C7zYjQt9C40YHRgtC-0YDQsCDigJMgNTcsINC-0YQuIDIxMA!5e0!3m2!1sru!2sru!4v1234567890"
+                    width="100%" 
+                    height="400" 
+                    style="border:0; border-radius: 8px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <a href="mailto:zavarocjnaya@mail.ru" class="footer-email">zavarocjnaya@mail.ru</a>
+        <span class="footer-copy">Заварочная © Все права защищены. 2026</span>
+        <div class="social-links">
+            <a href="#" class="social-link-placeholder" aria-label="Telegram"><img src="images/icons/tg.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="VK"><img src="images/icons/vk.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="YouTube"><img src="images/icons/yt.svg" alt=""></a>
+        </div>
+    </footer>
+
+    <script src="js/contacts.js"></script>
+</body>
+</html>

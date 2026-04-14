@@ -1,0 +1,53 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Cappuccino",
+            "image": "images/cap_card.png",
+            "price": "1000 руб/кг",
+            "theme": "dark"
+        },
+        {
+            "id": 2,
+            "name": "Espresso",
+            "image": "images/ess_card.png",
+            "price": "1000 руб/кг",
+            "theme": "light"
+        },
+        {
+            "id": 3,
+            "name": "Dior Roasting",
+            "image": "images/dior_card.png",
+            "price": "1000 руб/кг",
+            "theme": "pattern"
+        },
+        {
+            "id": 4,
+            "name": "bros",
+            "image": "images/bros_pic.png",
+            "price": "1200 руб/кг",
+            "theme": "light"
+        },
+        {
+            "id": 5,
+            "name": "sol",
+            "image": "images/sol_pic.png",
+            "price": "1100 руб/кг",
+            "theme": "dark"
+        },
+        {
+            "id": 6,
+            "name": "gain",
+            "image": "images/gain_pic.png",
+            "price": "1500 руб/кг",
+            "theme": "pattern"
+        }
+    ],
+    "settings": {
+        "slidesPerView": 3,
+        "slidesPerViewTablet": 2,
+        "slidesPerViewMobile": 1,
+        "loop": false,
+        "autoplay": false
+    }
+}

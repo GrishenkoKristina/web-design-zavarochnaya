@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Заварочная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;500;600&family=Noto+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/catalog.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Заварочная</a>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link active">Каталог</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+            <a href="#" class="cart">
+                <span>Корзина</span>
+                <img src="images/icons/cart.svg" alt="">
+            </a>
+        </nav>
+    </header>
+
+    <section class="catalog">
+        <h1 class="catalog-title">Каталог</h1>
+        
+        <div class="catalog-grid">
+            <div class="products-area" id="catalogGrid">
+            </div>
+
+            <aside class="filters-area">
+                <div class="filters-header">
+                    <p>Фильтры <span>⠀</span> <img src="images/icons/filters.svg" alt=""></p>
+                    <button class="filters-toggle" id="filtersToggle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="filters-content" id="filtersContent">
+                    <div class="filter-group">
+                        <label class="filter-label">Сорт</label>
+                        <select class="filter-select" id="filterSort">
+                            <option value="">Выберите сорт</option>
+                            <option value="arabica">Арабика</option>
+                            <option value="robusta">Робуста</option>
+                            <option value="blend">Бленд</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label class="filter-label">Страна</label>
+                        <select class="filter-select" id="filterCountry">
+                            <option value="">Выберите страну</option>
+                            <option value="brazil">Бразилия</option>
+                            <option value="colombia">Колумбия</option>
+                            <option value="ethiopia">Эфиопия</option>
+                            <option value="india">Индия</option>
+                            <option value="guatemala">Гватемала</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label class="filter-label">Содержание кофеина</label>
+                        <select class="filter-select" id="filterCaffeine">
+                            <option value="">от 0 до 5%</option>
+                            <option value="low">Низкое (0-1%)</option>
+                            <option value="medium">Среднее (1-3%)</option>
+                            <option value="high">Высокое (3-5%)</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label class="filter-label">Степень обжарки</label>
+                        <select class="filter-select" id="filterRoast">
+                            <option value="">Выберите обжарку</option>
+                            <option value="light">Светлая</option>
+                            <option value="medium">Средняя</option>
+                            <option value="medium-dark">Средне-тёмная</option>
+                            <option value="dark">Тёмная</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label class="filter-label">Высота произрастания</label>
+                        <select class="filter-select" id="filterAltitude">
+                            <option value="">Выберите высоту произрастания</option>
+                            <option value="low">Низкая (до 1000 м)</option>
+                            <option value="medium">Средняя (1000-1500 м)</option>
+                            <option value="high">Высокая (1500-2000 м)</option>
+                            <option value="very-high">Очень высокая (2000+ м)</option>
+                        </select>
+                    </div>
+
+                    <button class="btn-filter" id="applyFilters">Сортировать</button>
+                </div>
+            </aside>
+        </div>
+
+        <div class="pagination-area" id="pagination">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <a href="mailto:zavarocjnaya@mail.ru" class="footer-email">zavarocjnaya@mail.ru</a>
+        <span class="footer-copy">Заварочная © Все права защищены. 2026</span>
+        <div class="social-links">
+            <a href="#" class="social-link-placeholder" aria-label="Telegram"><img src="images/icons/tg.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="VK"><img src="images/icons/vk.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="YouTube"><img src="images/icons/yt.svg" alt=""></a>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+</body>
+</html>

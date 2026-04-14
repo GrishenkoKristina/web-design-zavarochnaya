@@ -1,0 +1,103 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Cappuccino",
+            "image": "images/cap_card.png",
+            "price": "1000 руб/кг",
+            "sort": "arabica",
+            "country": "brazil",
+            "caffeine": "medium",
+            "roast": "dark",
+            "altitude": "medium"
+        },
+        {
+            "id": 2,
+            "name": "Espresso",
+            "image": "images/ess_card.png",
+            "price": "1200 руб/кг",
+            "sort": "blend",
+            "country": "colombia",
+            "caffeine": "high",
+            "roast": "medium",
+            "altitude": "high"
+        },
+        {
+            "id": 3,
+            "name": "Dior Roasting",
+            "image": "images/dior_card.png",
+            "price": "900 руб/кг",
+            "sort": "arabica",
+            "country": "ethiopia",
+            "caffeine": "low",
+            "roast": "light",
+            "altitude": "very-high"
+        },
+        {
+            "id": 4,
+            "name": "Coffee Bros",
+            "image": "images/bros_pic.png",
+            "price": "1050 руб/кг",
+            "sort": "robusta",
+            "country": "india",
+            "caffeine": "high",
+            "roast": "dark",
+            "altitude": "low"
+        },
+        {
+            "id": 5,
+            "name": "Solberg & Hansen",
+            "image": "images/sol_pic.png",
+            "price": "1300 руб/кг",
+            "sort": "arabica",
+            "country": "guatemala",
+            "caffeine": "medium",
+            "roast": "medium-dark",
+            "altitude": "high"
+        },
+        {
+            "id": 6,
+            "name": "Gainful",
+            "image": "images/gain_pic.png",
+            "price": "1650 руб/кг",
+            "sort": "blend",
+            "country": "brazil",
+            "caffeine": "medium",
+            "roast": "dark",
+            "altitude": "medium"
+        },
+        {
+            "id": 7,
+            "name": "Toscana",
+            "image": "images/mog_pic.png",
+            "price": "1100 руб/кг",
+            "sort": "arabica",
+            "country": "ethiopia",
+            "caffeine": "low",
+            "roast": "light",
+            "altitude": "very-high"
+        },
+        {
+            "id": 8,
+            "name": "Mezmiz",
+            "image": "images/mez_pic.png",
+            "price": "1200 руб/кг",
+            "sort": "robusta",
+            "country": "india",
+            "caffeine": "high",
+            "roast": "medium",
+            "altitude": "low"
+        },
+        {
+            "id": 9,
+            "name": "Cocochine",
+            "image": "images/coco_pic.png",
+            "price": "1050 руб/кг",
+            "sort": "blend",
+            "country": "colombia",
+            "caffeine": "medium",
+            "roast": "medium-dark",
+            "altitude": "high"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Бразильский эспрессо",
+            "image": "images/hero_pic.png",
+            "price": "Цена: 1000 руб/кг",
+            "density": "4/5",
+            "acidity": "4/5",
+            "description": "Базовый сорт для эспрессо натуральной обработки из региона Серрадо — одного из трёх основных кофепроизводящих регионов Бразилии наряду с Суль-де-Минас и Можиана. Базовый сорт для эспрессо натуральной обработки из региона Серрадо — одного из трёх основных кофепроизводящих регионов Бразилии наряду с Суль-де-Минас и Можиана.",
+            "specs": {
+                "qGrade": "82",
+                "processing": "Натуральный",
+                "caffeine": "1,23%",
+                "roast": "Эспрессо",
+                "roaster": "LORING S70 PEREGRINE",
+                "region": "Серрадо",
+                "altitude": "850-1100 м"
+            }
+        },
+        {
+            "id": 2,
+            "name": "Эфиопский йоргачеф",
+            "image": "images/cap_card.png",
+            "price": "Цена: 1200 руб/кг",
+            "density": "3/5",
+            "acidity": "5/5",
+            "description": "Яркий представитель африканской кофейной школы с выраженной цитрусовой кислотностью и нотами бергамота. Выращен на высокогорных плантациях региона Йоргачеф.",
+            "specs": {
+                "qGrade": "86",
+                "processing": "Мытый",
+                "caffeine": "1,45%",
+                "roast": "Светлая",
+                "roaster": "PROBAT P12",
+                "region": "Йоргачеф",
+                "altitude": "1800-2200 м"
+            }
+        }
+    ],
+    "similar": [
+        {
+            "id": 3,
+            "name": "Cappuccino",
+            "image": "images/cap_card.png",
+            "price": "Цена: 1000 руб/кг"
+        },
+        {
+            "id": 4,
+            "name": "Espresso",
+            "image": "images/ess_card.png",
+            "price": "Цена: 1000 руб/кг"
+        },
+        {
+            "id": 5,
+            "name": "Dior Roasting",
+            "image": "images/dior_card.png",
+            "price": "Цена: 1000 руб/кг"
+        },
+        {
+            "id": 6,
+            "name": "Coffee Bros",
+            "image": "images/bros_pic.png",
+            "price": "Цена: 1050 руб/кг"
+        },
+        {
+            "id": 7,
+            "name": "Gainful",
+            "image": "images/gain_pic.png",
+            "price": "Цена: 1650 руб/кг"
+        }
+    ]
+}

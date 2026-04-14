@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара — Заварочная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;500;600&family=Noto+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/product.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Заварочная</a>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+            <a href="#" class="cart">
+                <span>Корзина</span>
+                <img src="images/icons/cart.svg" alt="">
+            </a>
+        </nav>
+    </header>
+
+    <section class="product-detail py-5">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-6 col-md-1">
+                    <div class="product-image-wrap p-2 rounded-3">
+                        <img src="" alt="" id="productImage" class="img-fluid rounded-3">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-12">
+                    <h1 class="product-title mb-3" id="productName"></h1>
+                    
+                    <div class="product-meta mb-3 d-flex gap-4">
+                        <span>Плотность: <span id="density"></span></span>
+                        <span>Кислотность: <span id="acidity"></span></span>
+                    </div>
+
+                    <p class="product-description mb-4" id="productDescription"></p>
+
+                    <div class="product-price mb-4" id="productPrice"></div>
+
+                    <div class="product-actions d-flex gap-3 mb-5">
+                        <button class="btn btn-add-cart" id="addToCartBtn">
+                            Добавить в корзину
+                        </button>
+                        <button class="btn btn-wishlist" id="wishlistBtn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="specs-section">
+                        <h3 class="specs-title mb-4">Характеристики</h3>
+                        <div class="row g-4" id="specsGrid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2 class="section-title">Популярные товары</h2>
+        <div class="products-slider">
+            <button class="slider-btn slider-btn-prev">‹</button>
+            <div class="products-grid" id="productsGrid">
+            </div>
+            <button class="slider-btn slider-btn-next">›</button>
+        </div>
+        <div class="slider-dots" id="sliderDots">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <a href="mailto:zavarocjnaya@mail.ru" class="footer-email">zavarocjnaya@mail.ru</a>
+        <span class="footer-copy">Заварочная © Все права защищены. 2026</span>
+        <div class="social-links">
+            <a href="#" class="social-link-placeholder" aria-label="Telegram"><img src="images/icons/tg.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="VK"><img src="images/icons/vk.svg" alt=""></a>
+            <a href="#" class="social-link-placeholder" aria-label="YouTube"><img src="images/icons/yt.svg" alt=""></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>
